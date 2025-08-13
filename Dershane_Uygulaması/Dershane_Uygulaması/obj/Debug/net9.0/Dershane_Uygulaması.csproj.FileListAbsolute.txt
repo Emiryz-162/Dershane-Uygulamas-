@@ -1,0 +1,14 @@
+C:\Users\pc\source\repos\Dershane_Uygulaması\Dershane_Uygulaması\bin\Debug\net9.0\Dershane_Uygulaması.exe
+C:\Users\pc\source\repos\Dershane_Uygulaması\Dershane_Uygulaması\bin\Debug\net9.0\Dershane_Uygulaması.deps.json
+C:\Users\pc\source\repos\Dershane_Uygulaması\Dershane_Uygulaması\bin\Debug\net9.0\Dershane_Uygulaması.runtimeconfig.json
+C:\Users\pc\source\repos\Dershane_Uygulaması\Dershane_Uygulaması\bin\Debug\net9.0\Dershane_Uygulaması.dll
+C:\Users\pc\source\repos\Dershane_Uygulaması\Dershane_Uygulaması\bin\Debug\net9.0\Dershane_Uygulaması.pdb
+C:\Users\pc\source\repos\Dershane_Uygulaması\Dershane_Uygulaması\obj\Debug\net9.0\Dershane_Uygulaması.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\source\repos\Dershane_Uygulaması\Dershane_Uygulaması\obj\Debug\net9.0\Dershane_Uygulaması.AssemblyInfoInputs.cache
+C:\Users\pc\source\repos\Dershane_Uygulaması\Dershane_Uygulaması\obj\Debug\net9.0\Dershane_Uygulaması.AssemblyInfo.cs
+C:\Users\pc\source\repos\Dershane_Uygulaması\Dershane_Uygulaması\obj\Debug\net9.0\Dershane_Uygulaması.csproj.CoreCompileInputs.cache
+C:\Users\pc\source\repos\Dershane_Uygulaması\Dershane_Uygulaması\obj\Debug\net9.0\Dershane_Uygulaması.dll
+C:\Users\pc\source\repos\Dershane_Uygulaması\Dershane_Uygulaması\obj\Debug\net9.0\refint\Dershane_Uygulaması.dll
+C:\Users\pc\source\repos\Dershane_Uygulaması\Dershane_Uygulaması\obj\Debug\net9.0\Dershane_Uygulaması.pdb
+C:\Users\pc\source\repos\Dershane_Uygulaması\Dershane_Uygulaması\obj\Debug\net9.0\Dershane_Uygulaması.genruntimeconfig.cache
+C:\Users\pc\source\repos\Dershane_Uygulaması\Dershane_Uygulaması\obj\Debug\net9.0\ref\Dershane_Uygulaması.dll
